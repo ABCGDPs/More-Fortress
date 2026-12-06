@@ -1,4 +1,63 @@
 {
+	"R-Defense-Super-Missile": {
+		"iconID": "IMAGE_RES_DEFENCE",
+		"id": "R-Defense-Super-Missile",
+		"msgName": "RES_EMP_MSL",
+		"name": "Missile Fortress",
+		"redStructures": [
+			"X-Super-Rocket"
+		],
+		"requiredResearch": [
+			"R-Defense-WallUpgrade10",
+			"R-Wpn-Missile-ROF03"
+		],
+		"researchPoints": 50000,
+		"researchPower": 450,
+		"resultStructures": [
+			"X-Super-Missile"
+		],
+		"statID": "X-Super-Missile"
+	},
+	"R-Defense-Super-Rocket": {
+		"iconID": "IMAGE_RES_DEFENCE",
+		"id": "R-Defense-Super-Rocket",
+		"msgName": "RES_EMP_RKT",
+		"name": "Heavy Rocket Bastion",
+		"redStructures": [
+			"X-Super-MRP"
+		],
+		"requiredResearch": [
+			"R-Wpn-RocketSlow-Accuracy02",
+			"R-Defense-WallUpgrade05",
+			"R-Wpn-Rocket-Damage08"
+		],
+		"researchPoints": 12000,
+		"researchPower": 375,
+		"resultStructures": [
+			"X-Super-Rocket"
+		],
+		"statID": "X-Super-Rocket"
+	},
+	"R-Defense-MassDriver": {
+		"iconID": "IMAGE_RES_DEFENCE",
+		"id": "R-Defense-MassDriver",
+		"msgName": "RES_EMP_MD",
+		"name": "Mass Driver Fortress",
+		"redStructures": [
+			"X-Super-Cannon"
+		],
+		"requiredResearch": [
+			"R-Wpn-RailGun03",
+			"R-Wpn-Rail-ROF03",
+			"R-Defense-WallUpgrade10"
+		],
+		"researchPoints": 50000,
+		"researchPower": 450,
+		"resultStructures": [
+			"X-Super-MassDriver"
+		],
+		"statID": "X-Super-MassDriver"
+	},
  "R-Defense-ATGM": {
   "iconID": "IMAGE_RES_DEFENCE",
   "id": "R-Defense-ATGM",
@@ -7,7 +66,7 @@
    "R-Wpn-Rocket-ATGM"
   ],
   "researchPoints": 2000,
-  "researchPower": 120,
+  "researchPower": 62,
   "resultStructures": [
    "Emplacement-ATGM"
   ],
@@ -21,8 +80,8 @@
    "R-Wpn-AAGun02",
    "R-Defense-WallUpgrade05"
   ],
-  "researchPoints": 6400,
-  "researchPower": 250,
+  "researchPoints": 14400,
+  "researchPower": 450,
   "resultStructures": [
    "X-Super-AA"
   ],
@@ -36,8 +95,8 @@
    "R-Wpn-MG4",
    "R-Defense-WallUpgrade03"
   ],
-  "researchPoints": 3200,
-  "researchPower": 150,
+  "researchPoints": 4800,
+  "researchPower": 200,
   "resultStructures": [
    "X-Super-AG"
   ],
@@ -51,8 +110,8 @@
    "R-Wpn-Flame2",
    "R-Defense-WallUpgrade03"
   ],
-  "researchPoints": 3200,
-  "researchPower": 150,
+  "researchPoints": 4800,
+  "researchPower": 200,
   "resultStructures": [
    "X-Super-Flame"
   ],
@@ -62,12 +121,15 @@
   "iconID": "IMAGE_RES_DEFENCE",
   "id": "R-Defense-Super-Howitzer",
   "name": "M1299 Howitzer Fortress",
+  "redStructures": [
+     "X-Super-Mortar"
+  ],
   "requiredResearch": [
    "R-Wpn-Howitzer-Damage04",
    "R-Defense-WallUpgrade08"
   ],
-  "researchPoints": 24000,
-  "researchPower": 750,
+  "researchPoints": 36600,
+  "researchPower": 450,
   "resultStructures": [
    "X-Super-Howitzer"
   ],
@@ -77,15 +139,18 @@
   "iconID": "IMAGE_RES_DEFENCE",
   "id": "R-Defense-Super-RIM116",
   "name": "Super RIM-116 AA Fortress",
+  "redStructures": [
+     "X-Super-Sunburst",
+	 "X-Super-AA"
+  ],
   "requiredResearch": [
    "R-Wpn-Missile-LtSAM",
-   "R-Defense-WallUpgrade05",
-   "R-Wpn-Missile-Accuracy01",
-   "R-Wpn-Missile-ROF01",
+   "R-Defense-WallUpgrade10",
+   "R-Wpn-Missile-ROF03",
    "R-Sys-Sensor-Upgrade03"
   ],
-  "researchPoints": 24000,
-  "researchPower": 750,
+  "researchPoints": 50000,
+  "researchPower": 450,
   "resultStructures": [
    "X-Super-RIM116"
   ],
@@ -100,8 +165,8 @@
    "R-Defense-WallUpgrade03",
    "R-Wpn-Rocket-Damage03"
   ],
-  "researchPoints": 3200,
-  "researchPower": 150,
+  "researchPoints": 4800,
+  "researchPower": 200,
   "resultStructures": [
    "X-Super-MRP"
   ],
@@ -111,32 +176,19 @@
   "iconID": "IMAGE_RES_DEFENCE",
   "id": "R-Defense-Super-Laser",
   "name": "Laser Fortress",
-  "requiredResearch": [
-   "R-Wpn-Laser02",
-   "R-Defense-WallUpgrade05"
+  "redStructures": [
+     "X-Super-AG"
   ],
-  "researchPoints": 12000,
-  "researchPower": 250,
+  "requiredResearch": [
+   "R-Wpn-HvyLaser",
+   "R-Defense-WallUpgrade08"
+  ],
+  "researchPoints": 28800,
+  "researchPower": 450,
   "resultStructures": [
    "X-Super-Laser"
   ],
   "statID": "X-Super-Laser"
- },
- "R-Defense-HvyEngrTruck": {
-  "iconID": "IMAGE_RES_DEFENCE",
-  "id": "R-Defense-HvyEngrTruck",
-  "name": "Heavy Engineering Truck",
-  "requiredResearch": [
-   "R-Sys-Spade1Mk1",
-   "R-Sys-MobileRepairTurretHvy",
-   "R-Defense-WallUpgrade05"
-  ],
-  "researchPoints": 4000,
-  "researchPower": 200,
-  "resultComponents": [
-   "HvyEngrConstruct"
-  ],
-  "statID": "HvyEngrConstruct"
  },
  "R-Defense-WallUpgrade13": {
   "category": "Wall",
@@ -145,8 +197,7 @@
   "imdName": "BLWALLH.PIE",
   "name": "Ultra-High Performance Concrete",
   "requiredResearch": [
-   "R-Defense-WallUpgrade12",
-   "R-Defense-HvyEngrTruck"
+   "R-Defense-WallUpgrade12"
   ],
   "researchPoints": 65535,
   "researchPower": 4500,
@@ -216,7 +267,7 @@
    "R-Wpn-Rocket01-LtAT"
   ],
   "researchPoints": 4000,
-  "researchPower": 200,
+  "researchPower": 125,
   "resultComponents": [
    "Rocket-ATGM"
   ],
@@ -228,11 +279,10 @@
   "name": "Mortar Fortress",
   "requiredResearch": [
    "R-Defense-WallUpgrade05",
-   "R-Wpn-Mortar-Damage04",
-   "R-Wpn-Mortar-Acc03"
+   "R-Wpn-Mortar-Damage04"
   ],
-  "researchPoints": 6400,
-  "researchPower": 250,
+  "researchPoints": 10000,
+  "researchPower": 312,
   "resultStructures": [
    "X-Super-Mortar"
   ],
@@ -243,12 +293,11 @@
   "id": "R-Defense-Super-WideSpec",
   "name": "Wide-Spectrum Sensor Fortress",
   "requiredResearch": [
-   "R-Sys-Sensor-WS",
    "R-Sys-Sensor-WSTower",
    "R-Defense-WallUpgrade08"
   ],
-  "researchPoints": 24000,
-  "researchPower": 750,
+  "researchPoints": 36600,
+  "researchPower": 450,
   "resultStructures": [
    "X-Super-WideSpec"
   ],
@@ -260,10 +309,10 @@
   "name": "Nexus Link Fortress",
   "requiredResearch": [
    "R-Sys-SpyTurret",
-   "R-Defense-WallUpgrade08"
+   "R-Defense-WallUpgrade10"
   ],
-  "researchPoints": 24000,
-  "researchPower": 750,
+  "researchPoints": 48800,
+  "researchPower": 450,
   "resultStructures": [
    "X-Super-Nexus"
   ],
@@ -273,13 +322,17 @@
   "iconID": "IMAGE_RES_DEFENCE",
   "id": "R-Defense-Super-Cannon3x",
   "name": "3x3 Cannon Fortress",
+  "redStructures": [
+     "X-Super-Cannon"
+  ],
   "requiredResearch": [
+   "R-Defense-Super-Cannon",
    "R-Defense-WallUpgrade08",
-   "R-Wpn-Cannon-Damage08",
+   "R-Wpn-Cannon-Damage09",
    "R-Wpn-Cannon-ROF03"
   ],
-  "researchPoints": 26000,
-  "researchPower": 750,
+  "researchPoints": 28800,
+  "researchPower": 450,
   "resultStructures": [
    "X-Super-Cannon3x"
   ],
@@ -292,8 +345,8 @@
   "requiredResearch": [
    "R-Defense-WallUpgrade05"
   ],
-  "researchPoints": 1000,
-  "researchPower": 50,
+  "researchPoints": 4000,
+  "researchPower": 125,
   "resultStructures": [
    "X-Large-Wall"
   ],
@@ -303,15 +356,16 @@
   "iconID": "IMAGE_RES_DEFENCE",
   "id": "R-Defense-Super-Plasma",
   "name": "Plasma Cannon Fortress",
-  "requiredResearch": [
-   "R-Defense-Super-Cannon",
-   "R-Wpn-Plasmite-Flamer",
-   "R-Wpn-Flamer-Damage08",
-   "R-Wpn-PlasmaCannon",
-   "R-Defense-WallUpgrade05"
+  "redStructures": [
+     "X-Super-Cannon",
+	 "X-Super-Flame"
   ],
-  "researchPoints": 24000,
-  "researchPower": 750,
+  "requiredResearch": [
+   "R-Wpn-HeavyPlasmaLauncher",
+   "R-Defense-WallUpgrade10"
+  ],
+  "researchPoints": 44800,
+  "researchPower": 450,
   "resultStructures": [
    "X-Super-Plasma"
   ],
@@ -337,9 +391,37 @@
    },
    {
     "class": "Weapon",
+    "filterParameter": "Id",
+    "filterValue": "MortarEMP",
+    "parameter": "HitChance",
+    "value": 10
+   },
+   {
+    "class": "Weapon",
     "filterParameter": "ImpactClass",
     "filterValue": "MORTARS",
     "parameter": "ShortHitChance",
+    "value": 10
+   },
+   {
+    "class": "Weapon",
+    "filterParameter": "Id",
+    "filterValue": "MortarEMP",
+    "parameter": "ShortHitChance",
+    "value": 10
+   },
+   {
+    "class": "Weapon",
+    "filterParameter": "ImpactClass",
+    "filterValue": "MORTARS",
+    "parameter": "MaxRange",
+    "value": 10
+   },
+   {
+    "class": "Weapon",
+    "filterParameter": "Id",
+    "filterValue": "MortarEMP",
+    "parameter": "MaxRange",
     "value": 10
    }
   ],
@@ -354,11 +436,63 @@
    "R-Wpn-Sunburst",
    "R-Defense-WallUpgrade05"
   ],
-  "researchPoints": 6400,
-  "researchPower": 250,
+  "researchPoints": 8400,
+  "researchPower": 262,
   "resultStructures": [
    "X-Super-Sunburst"
   ],
   "statID": "X-Super-Sunburst"
+ },
+ "R-Defense-Super-ATGM": {
+  "iconID": "IMAGE_RES_DEFENCE",
+  "id": "R-Defense-Super-ATGM",
+  "name": "ATGM Array Fortress",
+  "requiredResearch": [
+   "R-Wpn-Rocket-ATGM",
+   "R-Wpn-Rocket07-Tank-Killer",
+   "R-Wpn-RocketSlow-Accuracy02",
+   "R-Defense-WallUpgrade05"
+  ],
+  "researchPoints": 9000,
+  "researchPower": 281,
+  "resultStructures": [
+   "X-Super-ATGM"
+  ],
+  "statID": "X-Super-ATGM"
+ },
+ "R-Defense-Super-Gauss3x": {
+  "iconID": "IMAGE_RES_DEFENCE",
+  "id": "R-Defense-Super-Gauss3x",
+  "name": "3x3 Mass Driver Fortress",
+  "redStructures": [
+     "X-Super-Cannon3x"
+  ],
+  "requiredResearch": [
+   "R-Defense-MassDriver",
+   "R-Defense-WallUpgrade13"
+  ],
+  "researchPoints": 65535,
+  "researchPower": 450,
+  "resultStructures": [
+   "X-Super-Gauss3x"
+  ],
+  "statID": "X-Super-Gauss3x"
+ },
+ "R-Defense-Super-PartGun3x": {
+  "iconID": "IMAGE_RES_DEFENCE",
+  "id": "R-Defense-Super-PartGun3x",
+  "name": "3x3 Particle Gun Fortress",
+  "requiredResearch": [
+   "R-Defense-Super-Laser",
+   "R-Wpn-ParticleGun",
+   "R-Wpn-Energy-Damage03",
+   "R-Defense-WallUpgrade13"
+  ],
+  "researchPoints": 56600,
+  "researchPower": 450,
+  "resultStructures": [
+   "X-Super-PartGun3x"
+  ],
+  "statID": "X-Super-PartGun3x"
  }
 }

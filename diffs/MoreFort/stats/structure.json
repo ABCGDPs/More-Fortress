@@ -24,11 +24,11 @@
  "X-Super-AA": {
   "armour": 15,
   "breadth": 2,
-  "buildPoints": 1500,
-  "buildPower": 750,
+  "buildPoints": 2000,
+  "buildPower": 1200,
   "combinesWithWall": true,
   "height": 4,
-  "hitpoints": 2800,
+  "hitpoints": 3200,
   "id": "X-Super-AA",
   "name": "AA Flak Fortress",
   "resistance": 100,
@@ -47,7 +47,7 @@
  "X-Super-AG": {
   "armour": 8,
   "breadth": 2,
-  "buildPoints": 650,
+  "buildPoints": 1000,
   "buildPower": 750,
   "combinesWithWall": true,
   "height": 2,
@@ -70,8 +70,8 @@
  "X-Super-Flame": {
   "armour": 8,
   "breadth": 2,
-  "buildPoints": 650,
-  "buildPower": 750,
+  "buildPoints": 1000,
+  "buildPower": 800,
   "combinesWithWall": true,
   "height": 2,
   "hitpoints": 1600,
@@ -94,7 +94,7 @@
   "armour": 15,
   "breadth": 2,
   "buildPoints": 2000,
-  "buildPower": 1250,
+  "buildPower": 1500,
   "combinesWithWall": true,
   "height": 2,
   "hitpoints": 3200,
@@ -137,13 +137,13 @@
   "width": 2
  },
  "X-Super-Howitzer": {
- "armour": 15,
+  "armour": 15,
   "breadth": 2,
   "buildPoints": 2000,
-  "buildPower": 1800,
+  "buildPower": 2250,
   "combinesWithWall": true,
   "height": 4,
-  "hitpoints": 4000,
+  "hitpoints": 3200,
   "id": "X-Super-Howitzer",
   "name": "M1299 Howitzer Fortress",
   "resistance": 100,
@@ -162,8 +162,8 @@
  "X-Super-MRP": {
   "armour": 8,
   "breadth": 2,
-  "buildPoints": 650,
-  "buildPower": 750,
+  "buildPoints": 1000,
+  "buildPower": 900,
   "combinesWithWall": true,
   "height": 2,
   "hitpoints": 1600,
@@ -185,7 +185,7 @@
  "X-Super-Mortar": {
   "armour": 15,
   "breadth": 2,
-  "buildPoints": 650,
+  "buildPoints": 2000,
   "buildPower": 1000,
   "combinesWithWall": true,
   "height": 2,
@@ -250,8 +250,8 @@
   "type": "FORTRESS",
   "userLimits": [
    0,
-   2,
-   2
+   1,
+   5
   ],
   "weapons": [
    "NexusSuper"
@@ -262,13 +262,13 @@
   "armour": 30,
   "breadth": 3,
   "buildPoints": 4000,
-  "buildPower": 5000,
+  "buildPower": 2000,
   "combinesWithWall": true,
   "height": 5,
-  "hitpoints": 6400,
+  "hitpoints": 4800,
   "id": "X-Super-Cannon3x",
   "name": "3x3 Cannon Fortress",
-  "resistance": 100,
+  "resistance": 200,
   "sensorID": "FortressSensor",
   "strength": "HARD",
   "structureModel": [
@@ -284,7 +284,7 @@
  "X-Large-Wall": {
   "armour": 15,
   "breadth": 2,
-  "buildPoints": 500,
+  "buildPoints": 650,
   "buildPower": 100,
   "height": 2,
   "hitpoints": 2800,
@@ -302,7 +302,7 @@
   "armour": 15,
   "breadth": 2,
   "buildPoints": 2500,
-  "buildPower": 1750,
+  "buildPower": 2800,
   "combinesWithWall": true,
   "height": 2,
   "hitpoints": 3200,
@@ -324,11 +324,11 @@
  "X-Super-Sunburst": {
   "armour": 15,
   "breadth": 2,
-  "buildPoints": 1750,
-  "buildPower": 1000,
+  "buildPoints": 2000,
+  "buildPower": 1250,
   "combinesWithWall": true,
   "height": 2,
-  "hitpoints": 2800,
+  "hitpoints": 3200,
   "id": "X-Super-Sunburst",
   "name": "Large Sunburst Array Fortress",
   "resistance": 100,
@@ -343,5 +343,74 @@
    "SunburstSuper"
   ],
   "width": 2
+ },
+ "X-Super-ATGM": {
+  "armour": 15,
+  "breadth": 2,
+  "buildPoints": 2000,
+  "buildPower": 1000,
+  "combinesWithWall": true,
+  "height": 4,
+  "hitpoints": 3200,
+  "id": "X-Super-ATGM",
+  "name": "ATGM Array Fortress",
+  "resistance": 100,
+  "sensorID": "FortressSensor",
+  "strength": "HARD",
+  "structureModel": [
+   "stwpfcan.pie"
+  ],
+  "thermal": 15,
+  "type": "FORTRESS",
+  "weapons": [
+   "Super-ATGM"
+  ],
+  "width": 2
+ },
+ "X-Super-Gauss3x": {
+  "armour": 30,
+  "breadth": 3,
+  "buildPoints": 4000,
+  "buildPower": 3800,
+  "combinesWithWall": true,
+  "height": 5,
+  "hitpoints": 4800,
+  "id": "X-Super-Gauss3x",
+  "name": "3x3 Mass Driver Fortress",
+  "resistance": 200,
+  "sensorID": "FortressSensor",
+  "strength": "HARD",
+  "structureModel": [
+   "stwpfcan-1.5x.pie"
+  ],
+  "thermal": 30,
+  "type": "FORTRESS",
+  "weapons": [
+   "MassDriver_3x3"
+  ],
+  "width": 3
+ },
+ "X-Super-PartGun3x": {
+  "armour": 30,
+  "breadth": 3,
+  "buildPoints": 4000,
+  "buildPower": 3600,
+  "combinesWithWall": true,
+  "height": 5,
+  "hitpoints": 4800,
+  "id": "X-Super-PartGun3x",
+  "name": "3x3 Particle Gun Fortress",
+  "resistance": 200,
+  "sensorID": "FortressSensor",
+  "strength": "HARD",
+  "structureModel": [
+   "stwpfcan-1.5x.pie"
+  ],
+  "thermal": 30,
+  "type": "FORTRESS",
+  "weapons": [
+   "ParticleGun_3x3"
+  ],
+  "width": 3
  }
 }
