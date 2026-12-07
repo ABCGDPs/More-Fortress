@@ -45,7 +45,7 @@
  "AGFort": {
   "buildPoints": 1000,
   "buildPower": 400,
-  "damage": 85,
+  "damage": 75,
   "effectSize": 100,
   "facePlayer": 1,
   "firePause": 5,
@@ -625,7 +625,7 @@
 	"ParticleGun_3x3": {
 		"buildPoints": 5400,
 		"buildPower": 3600,
-		"damage": 5000,
+		"damage": 6000,
 		"designable": 1,
 		"effectSize": 500,
 		"explosionWav": "lsrexpl.ogg",
