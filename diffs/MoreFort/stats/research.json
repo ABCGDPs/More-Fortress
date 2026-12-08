@@ -361,8 +361,9 @@
 	 "X-Super-Flame"
   ],
   "requiredResearch": [
-   "R-Wpn-HeavyPlasmaLauncher",
-   "R-Defense-WallUpgrade10"
+   "R-Wpn-PlasmaCannon",
+   "R-Defense-Super-Cannon",
+   "R-Defense-WallUpgrade09"
   ],
   "researchPoints": 44800,
   "researchPower": 450,
@@ -449,12 +450,12 @@
   "name": "ATGM Array Fortress",
   "requiredResearch": [
    "R-Wpn-Rocket-ATGM",
-   "R-Wpn-Rocket07-Tank-Killer",
+   "R-Wpn-Rocket-Damage08",
    "R-Wpn-RocketSlow-Accuracy02",
    "R-Defense-WallUpgrade05"
   ],
-  "researchPoints": 9000,
-  "researchPower": 281,
+  "researchPoints": 12000,
+  "researchPower": 375,
   "resultStructures": [
    "X-Super-ATGM"
   ],
@@ -494,5 +495,37 @@
    "X-Super-PartGun3x"
   ],
   "statID": "X-Super-PartGun3x"
+ },
+ "R-Defense-Super-Repair": {
+  "iconID": "IMAGE_RES_DEFENCE",
+  "id": "R-Defense-Super-Repair",
+  "name": "Repair Fortress",
+  "requiredResearch": [
+   "R-Struc-RprFac-Upgrade06",
+   "R-Defense-WallUpgrade08"
+  ],
+  "researchPoints": 28800,
+  "researchPower": 450,
+  "resultStructures": [
+   "X-Super-PartGun3x"
+  ],
+  "statID": "X-Super-PartGun3x"
+ },
+ "R-Defense-Super-HowRot3x": {
+  "iconID": "IMAGE_RES_DEFENCE",
+  "id": "R-Defense-Super-HowRot3x",
+  "name": "3x3 M1299 Hellstorm",
+  "requiredResearch": [
+   "R-Defense-Super-Laser",
+   "R-Wpn-Howitzer03-Rot",
+   "R-Wpn-Howitzer-ROF04",
+   "R-Defense-WallUpgrade13"
+  ],
+  "researchPoints": 65535,
+  "researchPower": 450,
+  "resultStructures": [
+   "X-Super-HowRot3x"
+  ],
+  "statID": "X-Super-HowRot3x"
  }
 }
