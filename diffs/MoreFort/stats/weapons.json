@@ -125,7 +125,7 @@
  "LaserSuper": {
   "buildPoints": 2000,
   "buildPower": 600,
-  "damage": 225,
+  "damage": 300,
   "effectSize": 200,
   "explosionWav": "lrgexpl.ogg",
   "facePlayer": 1,

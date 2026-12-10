@@ -487,12 +487,12 @@
    "R-Defense-Super-Laser",
    "R-Wpn-ParticleGun",
    "R-Wpn-Energy-Damage03",
-   "R-Defense-WallUpgrade13"
+   "R-Defense-WallUpgrade12"
   ],
-  "researchPoints": 56600,
+  "researchPoints": 65535,
   "researchPower": 450,
   "resultStructures": [
-   "X-Super-PartGun3x"
+   "X-Super-PartGun3"
   ],
   "statID": "X-Super-PartGun3x"
  },
@@ -507,16 +507,16 @@
   "researchPoints": 28800,
   "researchPower": 450,
   "resultStructures": [
-   "X-Super-PartGun3x"
+   "X-Super-Repair"
   ],
-  "statID": "X-Super-PartGun3x"
+  "statID": "X-Super-Repair"
  },
  "R-Defense-Super-HowRot3x": {
   "iconID": "IMAGE_RES_DEFENCE",
   "id": "R-Defense-Super-HowRot3x",
   "name": "3x3 M1299 Hellstorm",
   "requiredResearch": [
-   "R-Defense-Super-Laser",
+   "R-Defense-Super-Howitzer",
    "R-Wpn-Howitzer03-Rot",
    "R-Wpn-Howitzer-ROF04",
    "R-Defense-WallUpgrade13"
