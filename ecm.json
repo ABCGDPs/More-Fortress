@@ -1,8 +1,0 @@
-{
-	"RepairCentre2": {
-		"id": "RepairCentre2",
-		"location": "TURRET",
-		"name": "Repair Center Turret 2",
-		"sensorModel": "GNHREPAR2.PIE"
-	}
-}
