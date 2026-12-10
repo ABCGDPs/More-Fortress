@@ -167,7 +167,7 @@ Mortar Fortress:
 - Radius Damage: 175 damage / 2 Tiles
 - Burn: no
 - Burn Damage: No
-- Note: Radar-Assisted Mortar Targeting (`R-Wpn-Mortar-Acc04`) adds another 10% accuracy after Target Acquisition shells
+- Note: Radar-Assisted Mortar Targeting (`R-Wpn-Mortar-Acc04`) adds another 10% range after Target Acquisition shells
 
 ATGM Array Fortress:
 
