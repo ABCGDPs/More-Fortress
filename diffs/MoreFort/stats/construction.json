@@ -2,12 +2,12 @@
   "HvyConstConstruct": {
 		"buildPoints": 1200,
 		"buildPower": 450,
-		"constructPoints": 15,
+		"constructPoints": 25,
 		"designable": 1,
 		"droidType": "DROID_CONSTRUCT",
 		"hitpoints": 100,
 		"id": "HvyConstConstruct",
-		"name": "Truck",
+		"name": "Heavy Truck",
 		"sensorModel": "giant_spade_mk67.pie",
 		"weight": 5000
   }
