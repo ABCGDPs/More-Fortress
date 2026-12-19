@@ -161,9 +161,9 @@
   "id": "R-Defense-Super-MRP",
   "name": "Large Rocket Pod Fortress",
   "requiredResearch": [
-   "R-Wpn-Rocket05-MiniPod",
    "R-Defense-WallUpgrade03",
-   "R-Wpn-Rocket-Damage03"
+   "R-Wpn-Rocket-Damage03",
+   "R-Wpn-Rocket-Accuracy01"
   ],
   "researchPoints": 4800,
   "researchPower": 200,
@@ -190,6 +190,21 @@
   ],
   "statID": "X-Super-Laser"
  },
+ "R-Defense-HvyConstTruck": {
+  "iconID": "IMAGE_RES_DEFENCE",
+  "id": "R-Defense-HvyConstTruck",
+  "name": "Heavy Construction Truck",
+  "requiredResearch": [
+   "R-Sys-Engineering03",
+   "R-Defense-WallUpgrade08"
+  ],
+  "researchPoints": 28800,
+  "researchPower": 450,
+  "resultComponents": [
+   "HvyConstConstruct"
+  ],
+  "statID": "HvyConstConstruct"
+ },
  "R-Defense-WallUpgrade13": {
   "category": "Wall",
   "iconID": "IMAGE_RES_DEFENCE",
@@ -197,7 +212,8 @@
   "imdName": "BLWALLH.PIE",
   "name": "Ultra-High Performance Concrete",
   "requiredResearch": [
-   "R-Defense-WallUpgrade12"
+   "R-Defense-WallUpgrade12",
+   "R-Defense-HvyConstTruck"
   ],
   "researchPoints": 65535,
   "researchPower": 4500,
@@ -452,6 +468,7 @@
    "R-Wpn-Rocket-ATGM",
    "R-Wpn-Rocket-Damage08",
    "R-Wpn-RocketSlow-Accuracy02",
+   "R-Sys-Sensor-Upgrade03"
    "R-Defense-WallUpgrade05"
   ],
   "researchPoints": 12000,
